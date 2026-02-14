@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Image Detector - DeepFake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fake image detector</h1>
+            <p>An intelligent tool to detect modified images using artificial intelligence</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">🖼️</div>
+                    <h3>Drag and drop the image here</h3>
+                    <p>Or click to select a file</p>
+                    <p class="file-types">(JPG, PNG, JPEG - max 10MB)</p>
+                    <input type="file" id="imageInput" accept="image/*" hidden>
+                    <button class="btn-primary" id="selectBtn">select an image</button>
+                </div>
+                
+                <div class="image-preview" id="imagePreview" style="display: none;">
+                    <div class="preview-container">
+                        <img id="previewImage" src="" alt="Image preview">
+                    </div>
+                    <div class="image-info">
+                        <h4 id="imageName"></h4>
+                        <p id="imageSize"></p>
+                        <p id="imageDimensions"></p>
+                    </div>
+                    <div class="actions">
+                        <button class="btn-secondary" id="changeImageBtn">Upload an image</button>
+                        <button class="btn-primary" id="analyzeBtn">Image Analysis</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <h2>Detection Result</h2>
+                <div class="result-card" id="resultCard">
+                    <div class="result-icon" id="resultIcon">⏳</div>
+                    <h3 id="resultTitle">Analyzing...</h3>
+                    <p id="resultDescription">Please wait while the image is being analyzed.</p>
+                    <div class="progress-bar">
+                        <div class="progress" id="progressBar"></div>
+                    </div>
+                    <div class="confidence" id="confidenceContainer" style="display: none;">
+                        <p>Confidence Level: <span id="confidenceValue">0%</span></p>
+                    </div>
+                    <div class="details" id="detailsContainer" style="display: none;">
+                        <button class="btn-details" id="detailsBtn">Show Technical Details</button>
+                        <div class="technical-details" id="technicalDetails" style="display: none;">
+                            <h4>Technical Details</h4>
+                            <ul id="detailsList"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>How does the detector work?</h2>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="card-icon">🔍</div>
+                        <h3>Pattern Analysis</h3>
+                        <p>The system analyzes patterns and fine details in the image.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">🧠</div>
+                        <h3>Advanced Neural Network</h3>
+                        <p>Uses an advanced CNN model to detect anomalies and irregular patterns.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Instant Results</h3>
+                        <p>The user gets the analysis results within seconds.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="examples-section">
+                <h2>Examples of Fake Images</h2>
+                <div class="examples">
+                    <div class="example">
+                        <div class="example-image">🎭</div>
+                        <p>Swapped Faces</p>
+                    </div>
+                    <div class="example">
+                        <div class="example-image">🔄</div>
+                        <p>Altered Facial Expressions</p>
+                    </div>
+                    <div class="example">
+                        <div class="example-image">👥</div>
+                        <p>Digitally Added People</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Developed  by <a href="https://github.com/mmoo25678-maker">mohmmad mahmud</a> | &copy; 2024 DeepFake Detector</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
